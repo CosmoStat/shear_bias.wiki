@@ -20,5 +20,10 @@ Fait:
   git clone https://github.com/martinkilbinger/shear_bias.git
   cd shear_bias
   git checkout pure_python
-  python setup.py install --user
+  python3.6 setup.py install --user
+  ```
+
+  Pour la librairie `shear_bias` est trouvé, rajouter dans `~/.bashrc`:
+  ```bash
+  export PYTHOPATH=$PYTHONPATH:$HOME/.local/lib/python2.7/site-packages
   ```
