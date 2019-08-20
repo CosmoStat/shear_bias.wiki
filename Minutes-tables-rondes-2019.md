@@ -13,6 +13,7 @@ Fait:
   (Voir http://www.cosmostat.org/wp-content/uploads/2018/08/wl_tables_rondes.pdf)
   et le rapport de TR donné par Olivier l'année dernière
   (Voir).
+* Tous: regarder le papier Pujol et al. 2019, les codes python et notebooks 
 * Martin a créé un branche de `shear_bias` sans shapelens qu'on peut installer
   facilement. Sur la VM EDE19:
   ```bash
