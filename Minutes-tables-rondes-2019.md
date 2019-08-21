@@ -23,7 +23,8 @@ Fait:
   python3.6 setup.py install --user
   ```
 
-  Pour la librairie `shear_bias` est trouvé, rajouter dans `~/.bashrc`:
+  Pour que la librairie `shear_bias` soit trouvé, rajouter dans `~/.bashrc`:
   ```bash
   export PYTHOPATH=$PYTHONPATH:$HOME/.local/lib/python2.7/site-packages
+  . ~/.bashrc   # seulment la première fois après modification
   ```
