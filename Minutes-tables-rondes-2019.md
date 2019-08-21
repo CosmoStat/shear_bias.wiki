@@ -20,16 +20,12 @@ Fait:
   git clone https://github.com/martinkilbinger/shear_bias.git
   cd shear_bias
   git checkout pure_python
-  python3.6 setup.py install --user
+  python3.6 setup.py install [--user]
   ```
 
-  Pour que la librairie `shear_bias` soit être trouvée, rajouter dans `~/.bashrc`:
-  ```bash
-  export PYTHOPATH=$PYTHONPATH:$HOME/.local/lib/python2.7/site-packages
-  . ~/.bashrc   # seulment la première fois après modification
-  ```
+  Il faut s'assurer que la librairie `shear_bias` est trouvée par python/ipython/jupyter.
 
-  Si ne pas disponible, il faut installer `galsim`:
+  Si `galsim' n'est pas disponible, il faut l'installer:
   ```bash
   pip install galsim --user
   ```
