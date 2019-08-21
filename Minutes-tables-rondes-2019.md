@@ -28,3 +28,8 @@ Fait:
   export PYTHOPATH=$PYTHONPATH:$HOME/.local/lib/python2.7/site-packages
   . ~/.bashrc   # seulment la première fois après modification
   ```
+
+  Si ne pas disponible, il faut installer `galsim`:
+  ```bash
+  pip install galsim --user
+  ```
