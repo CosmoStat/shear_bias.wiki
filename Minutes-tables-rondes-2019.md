@@ -14,7 +14,7 @@ Fait:
   et le rapport de TR donné par Olivier l'année dernière
   (Voir).
 * Tous: regarder le papier Pujol et al. 2019, les codes python et notebooks 
-* Martin a créé un branche de `shear_bias` sans shapelens qu'on peut installer
+* Martin a créé une branche de `shear_bias` sans shapelens qu'on peut installer
   facilement. Sur la VM EDE19:
   ```bash
   git clone https://github.com/martinkilbinger/shear_bias.git
@@ -23,7 +23,7 @@ Fait:
   python3.6 setup.py install --user
   ```
 
-  Pour que la librairie `shear_bias` soit trouvé, rajouter dans `~/.bashrc`:
+  Pour que la librairie `shear_bias` soit être trouvée, rajouter dans `~/.bashrc`:
   ```bash
   export PYTHOPATH=$PYTHONPATH:$HOME/.local/lib/python2.7/site-packages
   . ~/.bashrc   # seulment la première fois après modification
