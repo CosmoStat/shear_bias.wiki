@@ -25,8 +25,10 @@ Olivier, Marion, Antonello, Axel, Martin.
 Axel a réussi à installer shapelens (en stand-alone), et tourner le notebook sous la VM
 (avec python2).
 
+#### Version pure python (pour le moment sans mesure de forme).
+
 Pour installer toutes les libraries python, utiliser `miniconda`:
-  - D'abord, installer conda en
+  * D'abord, installer conda en
     le téléchargant depuis https://docs.conda.io/en/latest/miniconda.html.
     Activer conda, et la commande `python` va lancer celle de `conda`, version 2.7:
 
@@ -35,7 +37,7 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
     ```
     (ca prend plusieures minutes...)
 
-  - Next, installer la librairie `shear_bias`:
+  * Next, installer la librairie `shear_bias`:
     ```bash
     git clone https://github.com/martinkilbinger/shear_bias.git
     cd shear_bias
@@ -43,5 +45,9 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
     python setup.py install --prefix /home/ede2019/miniconda3
     ```
 
-Installer shapelens:
-* Install tvm, https://github.com/rmjarvis/tmv
+    Avec cela, on devrait pouvoir tourner le jupyter notebook jusqu'à la mesure de forme
+    (shapelens).
+
+#### Version complète.
+   * Installer la version `pure python` (voir ci-dessous) mais avec la branche master.
+   * Installer tvm, tlcap, cfitsio (voir clé USB d'Axel)
