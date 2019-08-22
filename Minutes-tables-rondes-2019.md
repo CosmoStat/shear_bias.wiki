@@ -15,7 +15,9 @@ Fait:
   (Voir).
 * Tous: regarder le papier Pujol et al. 2019, les codes python et notebooks 
 * Martin a créé une branche *pure_python* de `shear_bias` sans shapelens qu'on peut installer
-  facilement. Sur la VM EDE19, le mieux est de le faire dans un environment `conda`.
+  facilement. Sur la VM EDE19, le mieux est de le faire dans un environment `conda`. Ca marche
+  avec python2.
+
   - D'abord, installer conda en
     le téléchargant depuis https://docs.conda.io/en/latest/miniconda.html.
     Activer conda, et la commande `python` va lancer celle de `conda`, version 3.7.
@@ -35,4 +37,10 @@ Fait:
     git checkout pure_python
     python setup.py install --prefix /home/ede2019/miniconda3
     ```
- 
+
+### 2me réunion, 22/09/2019
+
+Olivier, Marion, Antonello, Axel, Martin.
+
+Axel a réussi à installer shapelens (en stand-alone), et tourner le notebook sous la VM
+(avec python2).
