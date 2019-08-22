@@ -68,7 +68,12 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
      sudo make install
      cd ..
      ```
-   * Installer cfitsio (voir clé USB d'Axel)
+   * Installer cfitsio
+     ```bash
+     cd cfitsio
+     make
+     sudo make install
+     ```
    * Installer boost
      ```bash
      # Sous linus
