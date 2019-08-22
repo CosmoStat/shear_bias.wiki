@@ -70,9 +70,10 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
      ```
    * Installer cfitsio
      ```bash
-     cd cfitsio
+     cd cfitsio-3.47
      make
      sudo make install
+     cd ..
      ```
    * Installer boost
      ```bash
