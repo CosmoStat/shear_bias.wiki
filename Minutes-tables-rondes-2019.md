@@ -51,3 +51,9 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
 #### Version complète.
    * Installer la version `pure python` (voir ci-dessous) mais avec la branche master.
    * Installer tvm, tlcap, cfitsio (voir clé USB d'Axel)
+   * Installer boost
+     ```bash
+     # Sous linus
+     sudo apt-get install libboost-all-dev
+     ```
+   * Installer shapelens
