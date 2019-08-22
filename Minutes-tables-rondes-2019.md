@@ -50,7 +50,23 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
 
 #### Version complète.
    * Installer la version `pure python` (voir ci-dessous) mais avec la branche master.
-   * Installer tvm, tlcap, cfitsio (voir clé USB d'Axel)
+   * Installer tmv
+     ```bash
+     cd tmv0.71
+      sudo apt install scons
+     scons
+     scons install
+     cd ..
+     ```
+   * Installer tlcap
+     ```bash
+     cd tclap-1.2.2
+     ./configure
+     make
+     sudo make install
+     cd ..
+     ```
+   * Installer cfitsio (voir clé USB d'Axel)
    * Installer boost
      ```bash
      # Sous linus
