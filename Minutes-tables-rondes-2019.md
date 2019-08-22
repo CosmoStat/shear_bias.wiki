@@ -24,6 +24,7 @@ Fait:
     ```bash
     conda install -c conda-forge galsim
     conda install yaml pyyaml
+    conda install jupyter
     ```
   - Next, installer la librairie `shear_bias`:
     ```bash
