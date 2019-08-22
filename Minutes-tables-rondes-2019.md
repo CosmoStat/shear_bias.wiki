@@ -20,10 +20,12 @@ Fait:
     le téléchargant depuis https://docs.conda.io/en/latest/miniconda.html.
     Activer conda, et la commande `python` va lancer celle de `conda`, version 3.7.
 
-  - Puis, installer des autres packages avec conda (comme indiqué par Axel):
+  - Puis, installer des autres packages avec conda (comme indiqué par Axel, avec les bonnes versions):
     ```bash
-    conda install -c conda-forge galsim
-    conda install yaml pyyaml matplotlib
+    conda install -c conda-forge galsim=2.1.4
+    conda install yaml
+    conda install pyyaml=3.12
+    conda install matplotlib
     conda install jupyter
     ```
   - Next, installer la librairie `shear_bias`:
