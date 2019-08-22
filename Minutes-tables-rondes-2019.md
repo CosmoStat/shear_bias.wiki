@@ -26,7 +26,7 @@ Fait:
   Il faut s'assurer que la librairie `shear_bias` est trouvée par python/ipython/jupyter, par example
   en rajoutant le `PYTHONPATH` dans `~/.bashrc`. 
 
-  Si `galsim' n'est pas disponible, il faut l'installer:
+  Si `galsim` n'est pas disponible, il faut l'installer:
   ```bash
   pip install galsim --user
   ```
