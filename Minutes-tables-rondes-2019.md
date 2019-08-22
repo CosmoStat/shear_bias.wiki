@@ -23,7 +23,7 @@ Fait:
   - Puis, installer des autres packages avec conda (comme indiqué par Axel):
     ```bash
     conda install -c conda-forge galsim
-    conda install yaml
+    conda install yaml pyyaml
     ```
   - Next, installer la librairie `shear_bias`:
     ```bash
