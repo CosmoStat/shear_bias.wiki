@@ -23,7 +23,7 @@ Fait:
   - Puis, installer des autres packages avec conda (comme indiqué par Axel):
     ```bash
     conda install -c conda-forge galsim
-    conda install yaml pyyaml
+    conda install yaml pyyaml matplotlib
     conda install jupyter
     ```
   - Next, installer la librairie `shear_bias`:
@@ -31,13 +31,6 @@ Fait:
     git clone https://github.com/martinkilbinger/shear_bias.git
     cd shear_bias
     git checkout pure_python
-    python setup.py install --user
+    python setup.py install --prefix /home/ede2019/miniconda3
     ```
-
-  Il faut s'assurer que la librairie `shear_bias` est trouvée par python/ipython/jupyter, par example
-  en rajoutant le `PYTHONPATH` dans `~/.bashrc`. 
-
-  Si `galsim` n'est pas disponible, il faut l'installer:
-  ```bash
-  pip install galsim --user
-  ```
+ 
