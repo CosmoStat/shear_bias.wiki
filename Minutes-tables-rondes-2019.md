@@ -87,3 +87,4 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
      [sudo] make
      [sudo] make progs
      ```
+     Rajouter `shapelens/bin` à la PATH dans `~/.bashrc`.
