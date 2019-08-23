@@ -81,3 +81,8 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
      sudo apt-get install libboost-all-dev
      ```
    * Installer shapelens
+     ```bash
+     cd shapelens
+     [sudo] make
+     [sudo] make progs
+     ```
