@@ -83,6 +83,7 @@ Pour installer toutes les libraries python, utiliser `miniconda`:
    * Installer shapelens
      ```bash
      cd shapelens
+     rm -rf bin/get_shapes
      [sudo] make
      [sudo] make progs
      ```
